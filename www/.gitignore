@@ -1,0 +1,7 @@
+build/
+Pods/
+*.xcodeproj/
+*.xcworkspace/
+Payload/
+*.ipa
+Podfile.lock
